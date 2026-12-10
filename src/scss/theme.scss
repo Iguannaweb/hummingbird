@@ -14,3 +14,6 @@
 // Prestashop
 @import "prestashop";
 /* stylelint-enable */
+
+// Brand overrides: intentionally unlayered for priority over native layers.
+@import "jugamosuna/identity";
