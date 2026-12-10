@@ -13,9 +13,13 @@ $grid-breakpoints: (
 
 // Colors
 $blue: #0b69f6;
-$green: #188251;
-$red: #ff4657;
-$primary: $blue;
+$green: #28572e;
+$red: #a52c32;
+$primary: #28572e;
+$body-color: #262824;
+$border-color: #dedfd7;
+$body-secondary-color: #60675e;
+$headings-font-family: "Manrope", "Inter", sans-serif;
 $primary-text-emphasis: $primary;
 $danger: $red;
 $body-tertiary-color: rgba(#212529, 0.65);
@@ -33,14 +37,14 @@ $link-decoration: none;
 // Typography
 $font-family-base: "Inter", sans-serif;
 
-$h1-font-size: calc(var(--bs-body-font-size) * 2);
-$h2-font-size: calc(var(--bs-body-font-size) * 1.5);
-$h3-font-size: calc(var(--bs-body-font-size) * 1.25);
-$h4-font-size: calc(var(--bs-body-font-size) * 1.125);
+$h1-font-size: 2.5rem;
+$h2-font-size: 2rem;
+$h3-font-size: 1.5rem;
+$h4-font-size: 1.25rem;
 $h5-font-size: var(--bs-body-font-size);
 $h6-font-size: calc(var(--bs-body-font-size) * 0.875);
 
-$headings-font-weight: 600;
+$headings-font-weight: 800;
 $headings-margin-bottom: 1rem;
 
 // Box shadow
