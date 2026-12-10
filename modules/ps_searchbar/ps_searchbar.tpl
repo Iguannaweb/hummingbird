@@ -3,7 +3,7 @@
  * LICENSE.md file that was distributed with this source code.
  *}
 
-<div id="_desktop_ps_searchbar" class="order-2 ms-auto col-auto d-none d-md-flex align-items-center">
+<div id="_desktop_ps_searchbar" class="ju-header-search col d-flex align-items-center">
   <div id="ps_searchbar" class="ps-searchbar js-search-widget" data-search-controller-url="{$search_controller_url}">
     <form class="ps-searchbar__form" method="get" action="{$search_controller_url}" role="search">
       <input type="hidden" name="controller" value="search">
@@ -46,18 +46,3 @@
   </a>
 </template>
 
-{* MOBILE SEARCH BAR *}
-<div class="ps-searchbar--mobile d-md-none d-flex col-auto">
-  <div class="header-block d-flex align-items-center">
-    <a class="header-block__action-btn" href="#" role="button" data-bs-toggle="offcanvas" data-bs-target="#searchCanvas" aria-controls="searchCanvas" aria-label="{l s='Show search bar' d='Shop.Theme.Global'}">
-      <span class="material-icons header-block__icon" aria-hidden="true">&#xE8B6;</span>
-    </a>
-  </div>
-
-  <div class="ps-searchbar__offcanvas js-search-offcanvas offcanvas offcanvas-top h-auto" tabindex="-1" id="searchCanvas" aria-labelledby="offcanvasTopLabel">
-    <div class="offcanvas-header">
-      <div id="_mobile_ps_searchbar" class="ps-searchbar__container"></div>
-      <button type="button" class="btn btn-link" data-bs-dismiss="offcanvas" aria-label="{l s='Close search' d='Shop.Theme.Global'}">{l s='Cancel' d='Shop.Theme.Global'}</button>
-    </div>
-  </div>
-</div>
