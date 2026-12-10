@@ -1,0 +1,59 @@
+// Jugamos Una v0.1.0 — presentation only.
+:root {
+  --ju-green: #28572e;
+  --ju-green-dark: #194022;
+  --ju-orange: #f5a62e;
+  --ju-yellow: #ffd83d;
+  --ju-ink: #262824;
+  --ju-muted: #60675e;
+  --ju-bg: #f7f6f2;
+  --ju-white: #fff;
+  --ju-line: #dedfd7;
+  --ju-danger: #a52c32;
+  --ju-info: #245c83;
+  --ju-font: Inter, system-ui, sans-serif;
+  --ju-heading: Manrope, var(--ju-font);
+  --ju-radius: 12px;
+  --ju-shadow: 0 3px 12px #242b2010;
+  --ju-h1: 40px;
+  --ju-h2: 32px;
+  --ju-h3: 24px;
+  --ju-h4: 20px;
+}
+body { background: var(--ju-bg); color: var(--ju-ink); font-family: var(--ju-font); font-size: 16px; line-height: 1.55; }
+h1, h2, h3, h4, .h1, .h2, .h3, .h4 { font-family: var(--ju-heading); font-weight: 800; line-height: 1.18; letter-spacing: -.025em; }
+h1, .h1 { font-size: var(--ju-h1); }
+h2, .h2 { font-size: var(--ju-h2); }
+h3, .h3 { font-size: var(--ju-h3); }
+h4, .h4 { font-size: var(--ju-h4); }
+.btn { --bs-btn-border-radius: 8px; --bs-btn-font-weight: 700; --bs-btn-font-size: 1rem; }
+.btn-primary { --bs-btn-color: #fff; --bs-btn-bg: var(--ju-green); --bs-btn-border-color: var(--ju-green); --bs-btn-hover-color: #fff; --bs-btn-hover-bg: var(--ju-green-dark); --bs-btn-hover-border-color: var(--ju-green-dark); --bs-btn-active-bg: var(--ju-green-dark); --bs-btn-active-border-color: var(--ju-green-dark); --bs-btn-focus-shadow-rgb: 40, 87, 46; }
+.btn-outline-primary { --bs-btn-color: var(--ju-green); --bs-btn-border-color: var(--ju-green); --bs-btn-hover-bg: var(--ju-green); --bs-btn-hover-border-color: var(--ju-green); }
+.product-miniature__add.btn, .product-miniature__actions .btn-primary, .product-add-to-cart .btn-primary { --bs-btn-color: var(--ju-ink); --bs-btn-bg: var(--ju-yellow); --bs-btn-border-color: var(--ju-yellow); --bs-btn-hover-color: var(--ju-ink); --bs-btn-hover-bg: var(--ju-orange); --bs-btn-hover-border-color: var(--ju-orange); --bs-btn-active-color: var(--ju-ink); --bs-btn-active-bg: var(--ju-orange); --bs-btn-active-border-color: var(--ju-orange); }
+.btn:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--ju-info); outline-offset: 3px; }
+.form-control, .form-select { border-radius: 8px; min-height: 44px; }
+.form-control:focus, .form-select:focus { border-color: var(--ju-green); box-shadow: 0 0 0 .2rem #28572e26; }
+.header { background: #fff; box-shadow: var(--ju-shadow); }
+.header-top { background: var(--ju-yellow); --header-top-color: var(--ju-ink); --header-top-color-hover: var(--ju-green-dark); color: var(--ju-ink); }
+.header-bottom { background: #fff; padding-block: .75rem; }
+.header-bottom__h1 { font-size: unset; margin: 0; }
+.header-bottom .navbar-brand .logo { max-width: min(45vw, 263px); max-height: 70px; object-fit: contain; }
+.product-miniature__inner { background: #fff; border: 1px solid var(--ju-line); border-radius: 12px; box-shadow: var(--ju-shadow); }
+.product-miniature__top { border-radius: 12px 12px 0 0; }
+.product-miniature__bottom { padding: 12px; gap: 8px; }
+.product-miniature__infos a { color: var(--ju-ink); font-weight: 700; }
+.product-miniature__price { font-size: 24px; font-weight: 800; color: var(--ju-green-dark); font-variant-numeric: tabular-nums; }
+.product-miniature__regular-price { font-size: 14px; color: var(--ju-muted); }
+.card { --bs-card-border-radius: 12px; --bs-card-border-color: var(--ju-line); --bs-card-bg: #fff; }
+.cart-grid__content .card, .cart-grid__aside .card { box-shadow: var(--ju-shadow); }
+.cart-summary__total { font-size: 1.25rem; font-weight: 800; }
+.alert-warning { --bs-alert-bg: #fff0d4; --bs-alert-color: #754500; --bs-alert-border-color: var(--ju-orange); }
+.alert-success { --bs-alert-bg: #e6efe6; --bs-alert-color: var(--ju-green-dark); --bs-alert-border-color: #c4d6c5; }
+.alert-danger { --bs-alert-bg: #fbe7e7; --bs-alert-color: var(--ju-danger); --bs-alert-border-color: #e8b8ba; }
+.badge { border-radius: 5px; font-weight: 700; }
+@media (max-width: 767.98px) {
+  :root { --ju-h1: 30px; --ju-h2: 26px; --ju-h3: 22px; --ju-h4: 18px; }
+  .product-miniature__price { font-size: 21px; }
+  .header-bottom .navbar-brand .logo { max-height: 48px; }
+  .product-miniature__bottom { padding: 10px; }
+}
