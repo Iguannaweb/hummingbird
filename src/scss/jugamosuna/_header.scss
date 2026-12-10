@@ -38,3 +38,20 @@
   .ju-header-search .ps-searchbar__input { height: 46px; }
   .header-bottom .header-block__badge { position: absolute; top: 0; right: 0; }
 }
+
+/* Keep the search field usable at tablet widths. */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .header-bottom__logo { flex: 1 1 0; min-width: 0; justify-content: center; }
+  .header-bottom .navbar-brand .logo { max-width: 200px; max-height: 60px; }
+  .header-bottom .ju-header-actions { margin-inline-start: auto; }
+  .header-bottom .ju-header-actions .header-block__title { display: none !important; }
+  .header-bottom .ju-header-actions .header-block__badge { position: absolute; top: 0; right: 0; }
+  .header-bottom .ju-header-search { order: 3; flex: 0 0 100%; width: 100%; }
+}
+@media (max-width: 767.98px) {
+  .header-bottom .navbar-brand .logo { max-width: min(100%, 165px); }
+  .header .header-top .ju-mobile-contact { display: inline-flex; align-items: center; gap: .35rem; min-height: 24px; }
+  .header .header-top__left { justify-content: center; }
+}
+
+@media (max-width: 767.98px) { .ju-mobile-contact .material-icons { font-size: 16px; } .header-top__left #_desktop_ps_contactinfo { display: none; } }

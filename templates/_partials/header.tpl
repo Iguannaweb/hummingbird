@@ -26,6 +26,7 @@
         <div class="row">
           <div class="{$headerTop}__left col">
             {$smarty.capture.header_nav_1 nofilter}
+            <a class="ju-mobile-contact d-md-none" href="{$urls.pages.contact}"><i class="material-icons" aria-hidden="true">headset_mic</i>{l s='Contact us' d='Shop.Theme.Global'}</a>
           </div>
 
 
