@@ -46,6 +46,16 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: jugamosuna-${{ steps.package.outputs.version }}
-          path: dist/jugamosuna-${{ steps.package.outputs.version }}.zip
+          path: |
+            config/
+            assets/
+            templates/
+            modules/
+            plugins/
+            preview.png
+            favicon.ico
+            LICENSE.md
+            OFL-Manrope.txt
+            JUGAMOSUNA.md
           if-no-files-found: error
           retention-days: 30
