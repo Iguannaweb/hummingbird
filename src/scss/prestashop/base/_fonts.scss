@@ -17,3 +17,11 @@
     url("~material-design-icons-iconfont/dist/fonts/MaterialIcons-Regular.woff") format("woff");
   font-display: swap;
 }
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 200 800;
+  src: url("../../../fonts/manrope-variable.ttf") format("truetype");
+  font-display: swap;
+}

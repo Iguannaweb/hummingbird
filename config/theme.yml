@@ -1,10 +1,10 @@
 name: jugamosuna
 display_name: Jugamos Una
-version: 0.1.0
+version: 0.1.1
 author:
-  name: "PrestaShop Team and Contributors"
-  email: "pub@prestashop.com"
-  url: "https://www.prestashop-project.org/"
+  name: "Francisco Gálvez & AmigIA basado en Hummingbird"
+  email: ""
+  url: "https://jugamosuna.es/"
 
 meta:
   compatibility:
