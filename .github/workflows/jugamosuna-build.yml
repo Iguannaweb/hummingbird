@@ -59,3 +59,23 @@ jobs:
             JUGAMOSUNA.md
           if-no-files-found: error
           retention-days: 30
+
+      - name: Validate and package optional home modules
+        shell: bash
+        run: |
+          set -euo pipefail
+          for module in ju_preorders ju_newarrivals; do
+            find "ju-modules/$module" -name '*.php' -print0 | xargs -0 -n1 php -l
+            (cd ju-modules && zip -qr "../dist/$module-1.0.0.zip" "$module")
+            unzip -t "dist/$module-1.0.0.zip"
+            unzip -Z1 "dist/$module-1.0.0.zip" | grep -Fx "$module/$module.php"
+          done
+      - name: Upload optional home modules
+        uses: actions/upload-artifact@v7
+        with:
+          name: jugamosuna-home-modules-1.0.0
+          path: |
+            dist/ju_preorders-1.0.0.zip
+            dist/ju_newarrivals-1.0.0.zip
+          if-no-files-found: error
+          retention-days: 30
