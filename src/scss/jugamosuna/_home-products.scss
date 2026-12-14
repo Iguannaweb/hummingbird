@@ -1,0 +1,56 @@
+/**
+ * For the full copyright and license information, please view LICENSE.md.
+ */
+#index .ju-home-products {
+  margin-block: 36px;
+  padding-inline: 12px;
+}
+#index .ju-home-products__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+#index .ju-home-products__title { display: flex; align-items: center; gap: 12px; min-width: 0; }
+#index .ju-home-products__title h2 { margin: 0; color: var(--ju-ink); font-size: var(--ju-h2); }
+#index .ju-home-products__title p { margin: 4px 0 0; color: var(--ju-muted); font-size: .9rem; }
+#index .ju-home-products__icon {
+  display: grid; place-items: center; width: 48px; height: 48px; flex: 0 0 48px;
+  border-radius: 12px; background: #e6efe6; color: var(--ju-green); font-size: 26px;
+}
+#index .ju-home-products--preorder .ju-home-products__icon { background: #fff0d4; color: #754500; }
+#index .ju-home-products--preorder {
+  padding-block: 24px; background: #fff8eb; border-radius: 12px;
+}
+#index .ju-home-products__all {
+  display: inline-flex; align-items: center; gap: 4px; min-height: 44px;
+  color: var(--ju-green); font-weight: 700; font-size: .9rem; text-decoration: none;
+}
+#index .ju-home-products__all:hover { text-decoration: underline; }
+#index .ju-home-products .products {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+}
+#index .ju-preorder-card { position: relative; min-width: 0; }
+#index .ju-preorder-card > .product-miniature { height: 100%; }
+#index .ju-preorder-card__badge {
+  position: absolute; z-index: 3; top: 8px; right: 8px;
+  background: #ffd83d; color: #262824; border-radius: 5px;
+  padding: 4px 7px; font-size: .72rem; line-height: 1.2; font-weight: 700; pointer-events: none;
+}
+@media (min-width: 768px) {
+  #index .ju-home-products { padding-inline: 0; }
+  #index .ju-home-products .products { gap: 20px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #index .ju-home-products--preorder { padding-inline: 20px; }
+}
+@media (min-width: 1200px) {
+  #index .ju-home-products .products { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 767.98px) {
+  #index .ju-home-products { margin-block: 26px; }
+  #index .ju-home-products--preorder { padding-block: 16px; }
+  #index .ju-home-products__heading { gap: 4px; margin-bottom: 12px; }
+  #index .ju-home-products__icon { width: 40px; height: 40px; flex-basis: 40px; font-size: 22px; }
+}
+@media (max-width: 359px) { #index .ju-home-products .products { gap: 8px; } }

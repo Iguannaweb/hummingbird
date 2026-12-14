@@ -1,0 +1,3 @@
+# Jugamos Una - Preventas 1.0.0
+
+PrestaShop 9.2. Instalar primero ju_preorders, seleccionar una categoría de preventas y el número de productos. Solo incluye productos directamente asociados a esa categoría. No cambia stock, fechas ni permisos de compra. El orden de preventas es la posición de categoría. Para excluir preventas de las novedades de portada, instalar ju_newarrivals y desenganchar ps_newproducts de displayHome. La página nativa de novedades no cambia. Ambos módulos se ordenan independientemente en displayHome. Las novedades usan la antigüedad nativa, filtrando hasta 480 candidatos por solicitud. Los estilos corporativos se incluyen en el tema Jugamos Una 0.3.2.
